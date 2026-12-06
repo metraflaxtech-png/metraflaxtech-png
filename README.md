@@ -14,6 +14,10 @@ I design AI bots and agents, and I build open-source tools for AI coding agents.
 
 **[agents-md-sync](https://github.com/metraflaxtech-png/agents-md-sync)** — Keep AGENTS.md, CLAUDE.md, Cursor rules, and Copilot instructions in sync from one source file, with a linter and a CI check.
 
+**[mcp-server-docs-search](https://github.com/metraflaxtech-png/mcp-server-docs-search)** — An MCP server that lets Claude Code, Cursor, and other AI agents search your local Markdown docs with BM25, returning the exact section and line numbers.
+
+**[llm-tool-schema-lint](https://github.com/metraflaxtech-png/llm-tool-schema-lint)** — Lint LLM function-calling and MCP tool schemas (OpenAI, Anthropic, MCP) for missing descriptions, broken JSON Schema, and strict-mode problems.
+
 Python · TypeScript · LLMs · Claude Code · Cursor
 
 Contributions are welcome. If something here is useful, or you want to improve it, open an issue or a pull request.
