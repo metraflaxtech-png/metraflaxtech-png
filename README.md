@@ -18,6 +18,8 @@ I design AI bots and agents, and I build open-source tools for AI coding agents.
 
 **[llm-tool-schema-lint](https://github.com/metraflaxtech-png/llm-tool-schema-lint)** — Lint LLM function-calling and MCP tool schemas (OpenAI, Anthropic, MCP) for missing descriptions, broken JSON Schema, and strict-mode problems.
 
+**[mcp-server-git-history](https://github.com/metraflaxtech-png/mcp-server-git-history)** — An MCP server that gives Claude Code, Cursor, and other AI coding agents read-only git history: blame, line history, file history across renames, diffs, and churn.
+
 Python · TypeScript · LLMs · Claude Code · Cursor
 
 Contributions are welcome. If something here is useful, or you want to improve it, open an issue or a pull request.
