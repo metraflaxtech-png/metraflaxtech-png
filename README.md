@@ -20,6 +20,8 @@ I design AI bots and agents, and I build open-source tools for AI coding agents.
 
 **[mcp-server-git-history](https://github.com/metraflaxtech-png/mcp-server-git-history)** — An MCP server that gives Claude Code, Cursor, and other AI coding agents read-only git history: blame, line history, file history across renames, diffs, and churn.
 
+**[mcp-server-test-runner](https://github.com/metraflaxtech-png/mcp-server-test-runner)** — An MCP server that lets Claude Code, Cursor, and other AI coding agents discover and run a project's tests (pytest, go test, cargo test, Jest, Vitest) and get structured results: failing test ids, file:line, and short error excerpts.
+
 Python · TypeScript · LLMs · Claude Code · Cursor
 
 Contributions are welcome. If something here is useful, or you want to improve it, open an issue or a pull request.
