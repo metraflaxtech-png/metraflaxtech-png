@@ -22,6 +22,8 @@ I design AI bots and agents, and I build open-source tools for AI coding agents.
 
 **[mcp-server-test-runner](https://github.com/metraflaxtech-png/mcp-server-test-runner)** — An MCP server that lets Claude Code, Cursor, and other AI coding agents discover and run a project's tests (pytest, go test, cargo test, Jest, Vitest) and get structured results: failing test ids, file:line, and short error excerpts.
 
+**[claude-code-hooks-starter](https://github.com/metraflaxtech-png/claude-code-hooks-starter)** — Tested Claude Code hooks you can install in one command: block edits to secret files, auto-format files after every Write/Edit, and run tests when Claude finishes so failures go straight back to it.
+
 Python · TypeScript · LLMs · Claude Code · Cursor
 
 Contributions are welcome. If something here is useful, or you want to improve it, open an issue or a pull request.
