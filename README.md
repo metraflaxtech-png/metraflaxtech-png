@@ -26,6 +26,8 @@ I design AI bots and agents, and I build open-source tools for AI coding agents.
 
 **[claude-code-subagents](https://github.com/metraflaxtech-png/claude-code-subagents)** — Ready-to-use Claude Code subagents for `.claude/agents/` (code-reviewer, test-writer, doc-updater, debugger, security-auditor), plus a linter that catches subagent front matter mistakes Claude Code skips or silently ignores.
 
+**[llm-output-extract](https://github.com/metraflaxtech-png/llm-output-extract)** — Extract and validate structured output from LLM replies: pull JSON out of Markdown fences, prose, and XML/tool-call tags, repair trailing commas and cut-off JSON, and check the result against a JSON Schema.
+
 Python · TypeScript · LLMs · Claude Code · Cursor
 
 Contributions are welcome. If something here is useful, or you want to improve it, open an issue or a pull request.
