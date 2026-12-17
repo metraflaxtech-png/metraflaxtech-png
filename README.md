@@ -4,6 +4,18 @@ I design AI bots and agents, and I build open-source tools for AI coding agents.
 
 **Focus:** AI agents, LLM tooling, developer tools, and machine learning.
 
+## Flagship: repoweight
+
+**[repoweight](https://github.com/metraflaxtech-png/repoweight)**: see how much your repo weighs in LLM tokens, what's wasting context, and how to fit it into any context window. One command gives you an interactive token treemap, a fit chart from 8K to 2M tokens, noise detection (lockfiles, minified and generated code, snapshots, fixtures), and ignore rules for Claude Code, Cursor, Aider and Gemini CLI. Zero dependencies.
+
+```bash
+uvx --from git+https://github.com/metraflaxtech-png/repoweight repoweight gh:vitejs/vite --open
+```
+
+<a href="https://metraflaxtech-png.github.io/repoweight/"><img src="https://raw.githubusercontent.com/metraflaxtech-png/repoweight/main/docs/assets/treemap.png" alt="repoweight token treemap of the vite repository" width="720"></a>
+
+[Live demo](https://metraflaxtech-png.github.io/repoweight/) · [Good first issues](https://github.com/metraflaxtech-png/repoweight/labels/good%20first%20issue)
+
 ## Featured
 
 **[agent-toolbelt](https://github.com/metraflaxtech-png/agent-toolbelt)** — Ready-to-use skills, rules, and prompts for AI coding agents, including Claude Code skills, Cursor rules, and AGENTS.md snippets.
