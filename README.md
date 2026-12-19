@@ -4,6 +4,12 @@
 I build open-source tools for coding agents and LLM workflows.
 
 
+## Branchweft: see what the final diff missed
+
+[Branchweft](https://github.com/metraflaxtech-png/branchweft) compares a branch’s final diff with its first-parent history. One local command shows which paths changed, which commits touched them, and what disappeared from the final patch.
+
+[Try the interactive demo](https://metraflaxtech-png.github.io/branchweft/) with Flask, Click, or Rich.
+
 ## repoweight: catch context growth in CI
 
 [Context Budget Rules](https://github.com/metraflaxtech-png/repoweight/releases/tag/v0.3.0) sets a token budget for an individual file or folder. In the Flask example, `uv.lock` adds 60,375 estimated tokens against a 20,000-token growth cap.
