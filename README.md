@@ -12,7 +12,7 @@ I build open-source tools for coding agents and LLM workflows.
 
 ## Docs Search: open the exact match
 
-[Docs Search v0.5.0](https://github.com/metraflaxtech-png/mcp-server-docs-search/releases/tag/v0.5.0) passes an exact section from search to read, even when the same heading appears twice. [Try it on pip’s changelog](https://github.com/metraflaxtech-png/mcp-server-docs-search/tree/v0.5.0#try-the-pip-changelog-demo).
+[Docs Search v0.5.0](https://github.com/metraflaxtech-png/mcp-server-docs-search/releases/tag/v0.5.0) passes an exact section from search to read, even when the same heading appears twice. [Try it on pip’s changelog](https://github.com/metraflaxtech-png/mcp-server-docs-search/blob/main#try-the-pip-changelog-demo).
 
 ## repoweight: catch context growth in CI
 
