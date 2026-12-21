@@ -4,11 +4,16 @@
 I build open-source tools for coding agents and LLM workflows.
 
 
-## Branchweft: see what the final diff missed
+## Branchweft Preflight: know what you're committing
 
-[Branchweft](https://github.com/metraflaxtech-png/branchweft) compares a branch’s final diff with its first-parent history. One local command shows which paths changed, which commits touched them, and what disappeared from the final patch.
+[Branchweft](https://github.com/metraflaxtech-png/branchweft) shows which paths are untracked, unstaged, staged, or ahead of your local upstream. If you edit a file again after staging it, Preflight shows both versions are present before you commit.
 
-[Try the interactive demo](https://metraflaxtech-png.github.io/branchweft/) with Flask, Click, or Rich.
+[Try it on Flask, Click, or Rich](https://metraflaxtech-png.github.io/branchweft/preflight.html) · [PyPI](https://pypi.org/project/branchweft/0.2.0/)
+
+```sh
+pip install branchweft
+branchweft --preflight
+```
 
 ## Docs Search: open the exact match
 
