@@ -10,6 +10,10 @@ I build open-source tools for coding agents and LLM workflows.
 
 [Try the interactive demo](https://metraflaxtech-png.github.io/branchweft/) with Flask, Click, or Rich.
 
+## Docs Search: open the exact match
+
+[Docs Search v0.5.0](https://github.com/metraflaxtech-png/mcp-server-docs-search/releases/tag/v0.5.0) passes an exact section from search to read, even when the same heading appears twice. [Try it on pip’s changelog](https://github.com/metraflaxtech-png/mcp-server-docs-search/tree/v0.5.0#try-the-pip-changelog-demo).
+
 ## repoweight: catch context growth in CI
 
 [Context Budget Rules](https://github.com/metraflaxtech-png/repoweight/releases/tag/v0.3.0) sets a token budget for an individual file or folder. In the Flask example, `uv.lock` adds 60,375 estimated tokens against a 20,000-token growth cap.
@@ -36,9 +40,6 @@ repoweight diff --help
 
 
 **[agents-md-sync](https://github.com/metraflaxtech-png/agents-md-sync)** — Keep agent instruction files in sync from one source, with a linter and CI check.
-
-
-**[mcp-server-docs-search](https://github.com/metraflaxtech-png/mcp-server-docs-search)** — Search local Markdown docs with section and line numbers.
 
 
 **[llm-tool-schema-lint](https://github.com/metraflaxtech-png/llm-tool-schema-lint)** — Lint LLM function-calling and MCP schemas for missing descriptions and invalid JSON Schema.
