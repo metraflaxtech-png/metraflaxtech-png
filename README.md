@@ -4,16 +4,18 @@
 I build open-source tools for coding agents and LLM workflows.
 
 
-## Branchweft Preflight: know what you're committing
+## Branchweft Review Delta: review only what changed
 
-[Branchweft](https://github.com/metraflaxtech-png/branchweft) shows which paths are untracked, unstaged, staged, or ahead of your local upstream. If you edit a file again after staging it, Preflight shows both versions are present before you commit.
+[Branchweft v0.3.0](https://github.com/metraflaxtech-png/branchweft/releases/tag/v0.3.0) compares the exact commit you last reviewed with the current one. See paths that changed again, dropped from the diff, or stayed identical, even after a rebase.
 
-[Try it on Flask, Click, or Rich](https://metraflaxtech-png.github.io/branchweft/preflight.html) · [PyPI](https://pypi.org/project/branchweft/0.2.0/)
+[Try the live Review Delta demo](https://metraflaxtech-png.github.io/branchweft/review.html) · [PyPI](https://pypi.org/project/branchweft/0.3.0/)
 
 ```sh
-pip install branchweft
-branchweft --preflight
+pip install branchweft==0.3.0
+branchweft --reviewed HEAD~1 --open
 ```
+
+[Preflight](https://metraflaxtech-png.github.io/branchweft/preflight.html) still shows untracked, unstaged, staged, and ahead paths before you commit.
 
 ## Docs Search: open the exact match
 
