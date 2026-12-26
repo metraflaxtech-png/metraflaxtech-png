@@ -1,74 +1,38 @@
 # Sangram More
 
+I build open-source developer tools for Git reviews, testing and project workflows.
 
-I build open-source tools for coding agents and LLM workflows.
+## [Branchweft](https://github.com/metraflaxtech-png/branchweft)
 
+Review only what changed since you last checked a pull request, even after a rebase. Save a local review checkpoint with `branchweft mark`, then run `branchweft --since-mark` after the next update.
 
-## Branchweft Review Delta: review only what changed
+**[Try the interactive demo](https://metraflaxtech-png.github.io/branchweft/review.html)** · [GitHub Action (v0.5.0)](https://github.com/metraflaxtech-png/branchweft/blob/v0.5.0/action.yml) · [PyPI](https://pypi.org/project/branchweft/)
 
-[Branchweft v0.3.0](https://github.com/metraflaxtech-png/branchweft/releases/tag/v0.3.0) compares the exact commit you last reviewed with the current one. See paths that changed again, dropped from the diff, or stayed identical, even after a rebase.
+The optional Action posts a review-delta summary on pull requests when permissions allow.
 
-[Try the live Review Delta demo](https://metraflaxtech-png.github.io/branchweft/review.html) · [PyPI](https://pypi.org/project/branchweft/0.3.0/)
+## [repoweight](https://github.com/metraflaxtech-png/repoweight)
 
-```sh
-pip install branchweft==0.3.0
-branchweft --reviewed HEAD~1 --open
-```
+Estimate repository context size, compare Git revisions and set per-path growth budgets in CI.
 
-[Preflight](https://metraflaxtech-png.github.io/branchweft/preflight.html) still shows untracked, unstaged, staged, and ahead paths before you commit.
+[Try the interactive Context Diff](https://metraflaxtech-png.github.io/repoweight/examples/context-diff.html) · [PyPI](https://pypi.org/project/repoweight/)
 
-## Docs Search: open the exact match
+## [prompttest](https://github.com/metraflaxtech-png/prompttest)
 
-[Docs Search v0.5.0](https://github.com/metraflaxtech-png/mcp-server-docs-search/releases/tag/v0.5.0) passes an exact section from search to read, even when the same heading appears twice. [Try it on pip’s changelog](https://github.com/metraflaxtech-png/mcp-server-docs-search/blob/main#try-the-pip-changelog-demo).
+Run YAML prompt regression tests from the terminal or CI. The built-in mock provider works offline, without API keys.
 
-## repoweight: catch context growth in CI
+[GitHub release](https://github.com/metraflaxtech-png/prompttest/releases/tag/v0.5.0)
 
-[Context Budget Rules](https://github.com/metraflaxtech-png/repoweight/releases/tag/v0.3.0) sets a token budget for an individual file or folder. In the Flask example, `uv.lock` adds 60,375 estimated tokens against a 20,000-token growth cap.
+## [agent-toolbelt](https://github.com/metraflaxtech-png/agent-toolbelt)
 
-[Try the budget report](https://metraflaxtech-png.github.io/repoweight/examples/context-budget.html) · [PyPI](https://pypi.org/project/repoweight/0.3.0/)
+Reusable workflows for code review, tests and other development tasks. Preview installer changes before writing anything into your project.
 
-```bash
-python -m pip install repoweight==0.3.0
-repoweight diff --help
-```
+[Browse the skills](https://github.com/metraflaxtech-png/agent-toolbelt/tree/main/skills) · [GitHub release](https://github.com/metraflaxtech-png/agent-toolbelt/releases/tag/v0.1.0)
 
-[![Context Diff report on Flask](https://raw.githubusercontent.com/metraflaxtech-png/repoweight/v0.3.0/docs/hero.svg)](https://metraflaxtech-png.github.io/repoweight/examples/context-budget.html)
+## More projects
 
-## Featured
+- [Docs Search](https://github.com/metraflaxtech-png/mcp-server-docs-search) — find and open the exact section of local documentation.
+- [Repo Context](https://github.com/metraflaxtech-png/mcp-server-repo-context) — browse and search a repository within a context budget.
+- [Git History](https://github.com/metraflaxtech-png/mcp-server-git-history) — inspect blame, renames, diffs and churn.
+- [Test Runner](https://github.com/metraflaxtech-png/mcp-server-test-runner) — run project tests and get structured failures.
 
-
-**[agent-toolbelt](https://github.com/metraflaxtech-png/agent-toolbelt)** — Reusable skills, rules, and prompts for coding agents.
-
-
-**[prompttest](https://github.com/metraflaxtech-png/prompttest)** — A small CLI for regression-testing LLM prompts with YAML suites, assertions, and a mock provider so tests run in CI without API keys.
-
-
-**[mcp-server-repo-context](https://github.com/metraflaxtech-png/mcp-server-repo-context)** — Get a repository tree, search files, and pack context within a token budget.
-
-
-**[agents-md-sync](https://github.com/metraflaxtech-png/agents-md-sync)** — Keep agent instruction files in sync from one source, with a linter and CI check.
-
-
-**[llm-tool-schema-lint](https://github.com/metraflaxtech-png/llm-tool-schema-lint)** — Lint LLM function-calling and MCP schemas for missing descriptions and invalid JSON Schema.
-
-
-**[mcp-server-git-history](https://github.com/metraflaxtech-png/mcp-server-git-history)** — Read-only Git history for agents: blame, renames, diffs, and churn.
-
-
-**[mcp-server-test-runner](https://github.com/metraflaxtech-png/mcp-server-test-runner)** — Run a project's tests and return failures with file, line, and short excerpts.
-
-
-**[Coding-agent hooks starter](https://github.com/metraflaxtech-png/claude-code-hooks-starter)** — Tested hooks that guard secret files, format edits, and run tests after a coding session.
-
-
-**[Subagent templates](https://github.com/metraflaxtech-png/claude-code-subagents)** — Templates for code review, tests, docs, and debugging, plus a front matter linter.
-
-
-**[llm-output-extract](https://github.com/metraflaxtech-png/llm-output-extract)** — Extract and validate structured output from LLM replies: pull JSON out of Markdown fences, prose, and XML/tool-call tags, repair trailing commas and cut-off JSON, and check the result against a JSON Schema.
-
-
-Python · TypeScript · LLMs
-
-
-Contributions are welcome. If something here is useful, or you want to improve it, open an issue or a pull request.
-
+Contributions are welcome. Each project has its own issues and contribution guide.
