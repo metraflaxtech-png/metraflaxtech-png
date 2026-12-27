@@ -6,9 +6,16 @@ I build open-source developer tools for Git reviews, testing and project workflo
 
 Review only what changed since you last checked a pull request, even after a rebase. Save a local review checkpoint with `branchweft mark`, then run `branchweft --since-mark` after the next update.
 
-**[Try the interactive demo](https://metraflaxtech-png.github.io/branchweft/review.html)** · [GitHub Action (v0.5.0)](https://github.com/metraflaxtech-png/branchweft/blob/v0.5.0/action.yml) · [PyPI](https://pypi.org/project/branchweft/)
+**[Try the interactive demo](https://metraflaxtech-png.github.io/branchweft/review.html)** · [GitHub Action (v0.6.0)](https://github.com/metraflaxtech-png/branchweft/blob/v0.6.0/action.yml) · [PyPI](https://pypi.org/project/branchweft/)
 
 The optional Action posts a review-delta summary on pull requests when permissions allow.
+
+## Selected upstream contributions
+
+- [Cyclopts #1263](https://github.com/BrianPugh/cyclopts/pull/1263): regression coverage for custom dispatchers in interactive shells.
+- [Formsy React #802](https://github.com/formsy/formsy-react/pull/802): emit one change notification after form reset.
+- [ActivityWatch #1582](https://github.com/ActivityWatch/aw-webui/pull/1582): preserve category names in filter URLs.
+- [rjaq #425](https://github.com/Constantine3/rjaq/pull/425): reject unexpected upgrade preflight results.
 
 ## [repoweight](https://github.com/metraflaxtech-png/repoweight)
 
