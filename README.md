@@ -37,6 +37,7 @@ Reusable workflows for code review, tests and other development tasks. Preview i
 
 ## More projects
 
+- [RepoQuest](https://github.com/metraflaxtech-png/repoquest): walk any codebase as a pixel-art map ([live demo](https://metraflaxtech-png.github.io/repoquest/)). Supported by [Sentry for Open Source](https://sentry.io/for/open-source/).
 - [Docs Search](https://github.com/metraflaxtech-png/mcp-server-docs-search) — find and open the exact section of local documentation.
 - [Repo Context](https://github.com/metraflaxtech-png/mcp-server-repo-context) — browse and search a repository within a context budget.
 - [Git History](https://github.com/metraflaxtech-png/mcp-server-git-history) — inspect blame, renames, diffs and churn.
